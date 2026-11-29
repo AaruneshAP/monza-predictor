@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-11-29T11:30:32.237609+00:00",
+  "updated_at": "2026-11-29T19:57:40.121594+00:00",
   "races": [
     {
       "round": 1,
@@ -154,7 +154,7 @@
       "slug": "2026-r22-qatar-grand-prix",
       "race_name": "Qatar Grand Prix",
       "race_date": "2026-11-29",
-      "status": "predicted"
+      "status": "completed"
     },
     {
       "round": 23,
@@ -164,36 +164,36 @@
       "status": "not_predicted"
     }
   ],
-  "next_race_slug": "2026-r22-qatar-grand-prix",
+  "next_race_slug": "2026-r23-abu-dhabi-grand-prix",
   "track_record": {
-    "races_scored": 12,
-    "winner_hit_rate_pct": 33.3,
-    "avg_brier_score_win": 0.0352,
-    "avg_mean_abs_position_error": 3.12,
-    "avg_podium_hits": 1.75,
-    "avg_baseline_brier_score_win": 0.0235
+    "races_scored": 13,
+    "winner_hit_rate_pct": 38.5,
+    "avg_brier_score_win": 0.0346,
+    "avg_mean_abs_position_error": 3.04,
+    "avg_podium_hits": 1.69,
+    "avg_baseline_brier_score_win": 0.0287
   },
   "calibration_bins": [
     {
       "bin_start": 0,
       "bin_end": 10,
-      "n": 217,
+      "n": 235,
       "avg_predicted_win_pct": 1.6,
       "actual_win_rate_pct": 0.9
     },
     {
       "bin_start": 10,
       "bin_end": 20,
-      "n": 27,
-      "avg_predicted_win_pct": 14.4,
-      "actual_win_rate_pct": 11.1
+      "n": 29,
+      "avg_predicted_win_pct": 14.3,
+      "actual_win_rate_pct": 10.3
     },
     {
       "bin_start": 20,
       "bin_end": 30,
-      "n": 12,
-      "avg_predicted_win_pct": 24.2,
-      "actual_win_rate_pct": 41.7
+      "n": 14,
+      "avg_predicted_win_pct": 24.1,
+      "actual_win_rate_pct": 42.9
     },
     {
       "bin_start": 30,

@@ -4,9 +4,9 @@
   "race_name": "Qatar Grand Prix",
   "slug": "2026-r22-qatar-grand-prix",
   "race_date": "2026-11-29",
-  "generated_at": "2026-11-29T11:30:30.442542+00:00",
+  "generated_at": "2026-11-29T19:57:38.288091+00:00",
   "backtest": false,
-  "status": "predicted",
+  "status": "completed",
   "n_simulations": 100000,
   "rain_probability_pct": 25.0,
   "grid_source": "live_qualifying",
@@ -23,10 +23,10 @@
       "team": "Mercedes",
       "grid_position": 2,
       "quali_time": null,
-      "win_pct": 26.9,
-      "win_pct_stdev": 0.7,
-      "podium_pct": 60.3,
-      "points_pct": 97.0,
+      "win_pct": 27.1,
+      "win_pct_stdev": 0.6,
+      "podium_pct": 60.5,
+      "points_pct": 96.9,
       "expected_position": 3.6,
       "contributions": {
         "base_score": 1.1187,
@@ -75,11 +75,11 @@
       "team": "Red Bull",
       "grid_position": 6,
       "quali_time": null,
-      "win_pct": 19.9,
+      "win_pct": 20.0,
       "win_pct_stdev": 0.5,
-      "podium_pct": 50.8,
-      "points_pct": 95.1,
-      "expected_position": 4.25,
+      "podium_pct": 50.9,
+      "points_pct": 95.0,
+      "expected_position": 4.26,
       "contributions": {
         "base_score": 1.0704,
         "terms": [
@@ -123,67 +123,15 @@
     },
     {
       "position": 3,
-      "driver": "RUS",
-      "team": "Mercedes",
-      "grid_position": 1,
-      "quali_time": null,
-      "win_pct": 14.8,
-      "win_pct_stdev": 0.5,
-      "podium_pct": 43.9,
-      "points_pct": 94.3,
-      "expected_position": 4.66,
-      "contributions": {
-        "base_score": 1.035,
-        "terms": [
-          {
-            "key": "quali_pace",
-            "label": "Quali pace",
-            "value": 0.25
-          },
-          {
-            "key": "season_form",
-            "label": "Season form (championship points)",
-            "value": 0.6453
-          },
-          {
-            "key": "grid_position",
-            "label": "Grid position",
-            "value": 0.0437
-          },
-          {
-            "key": "top_speed",
-            "label": "Top speed",
-            "value": 0.0447
-          },
-          {
-            "key": "tire_management",
-            "label": "Tire management",
-            "value": 0.061
-          },
-          {
-            "key": "historical_form",
-            "label": "Historical form at this circuit",
-            "value": 0.0153
-          },
-          {
-            "key": "pit_stops",
-            "label": "Pit stops",
-            "value": -0.025
-          }
-        ]
-      }
-    },
-    {
-      "position": 4,
       "driver": "NOR",
       "team": "McLaren",
       "grid_position": 3,
       "quali_time": null,
-      "win_pct": 14.2,
+      "win_pct": 14.4,
       "win_pct_stdev": 0.5,
-      "podium_pct": 42.5,
-      "points_pct": 93.8,
-      "expected_position": 4.78,
+      "podium_pct": 42.6,
+      "points_pct": 93.6,
+      "expected_position": 4.79,
       "contributions": {
         "base_score": 1.0272,
         "terms": [
@@ -226,16 +174,68 @@
       }
     },
     {
+      "position": 4,
+      "driver": "RUS",
+      "team": "Mercedes",
+      "grid_position": 1,
+      "quali_time": null,
+      "win_pct": 12.7,
+      "win_pct_stdev": 0.5,
+      "podium_pct": 39.8,
+      "points_pct": 93.2,
+      "expected_position": 4.97,
+      "contributions": {
+        "base_score": 1.0138,
+        "terms": [
+          {
+            "key": "quali_pace",
+            "label": "Quali pace",
+            "value": 0.25
+          },
+          {
+            "key": "season_form",
+            "label": "Season form (championship points)",
+            "value": 0.624
+          },
+          {
+            "key": "grid_position",
+            "label": "Grid position",
+            "value": 0.0437
+          },
+          {
+            "key": "top_speed",
+            "label": "Top speed",
+            "value": 0.0447
+          },
+          {
+            "key": "tire_management",
+            "label": "Tire management",
+            "value": 0.061
+          },
+          {
+            "key": "historical_form",
+            "label": "Historical form at this circuit",
+            "value": 0.0153
+          },
+          {
+            "key": "pit_stops",
+            "label": "Pit stops",
+            "value": -0.025
+          }
+        ]
+      }
+    },
+    {
       "position": 5,
       "driver": "LEC",
       "team": "Ferrari",
       "grid_position": 7,
       "quali_time": null,
-      "win_pct": 7.0,
-      "win_pct_stdev": 0.3,
-      "podium_pct": 26.1,
-      "points_pct": 87.1,
-      "expected_position": 6.26,
+      "win_pct": 7.1,
+      "win_pct_stdev": 0.4,
+      "podium_pct": 26.2,
+      "points_pct": 86.8,
+      "expected_position": 6.27,
       "contributions": {
         "base_score": 0.9318,
         "terms": [
@@ -279,69 +279,17 @@
     },
     {
       "position": 6,
-      "driver": "PIA",
-      "team": "McLaren",
-      "grid_position": 4,
-      "quali_time": null,
-      "win_pct": 5.8,
-      "win_pct_stdev": 0.3,
-      "podium_pct": 23.0,
-      "points_pct": 86.7,
-      "expected_position": 6.45,
-      "contributions": {
-        "base_score": 0.9182,
-        "terms": [
-          {
-            "key": "quali_pace",
-            "label": "Quali pace",
-            "value": 0.2159
-          },
-          {
-            "key": "season_form",
-            "label": "Season form (championship points)",
-            "value": 0.5885
-          },
-          {
-            "key": "grid_position",
-            "label": "Grid position",
-            "value": 0.0109
-          },
-          {
-            "key": "top_speed",
-            "label": "Top speed",
-            "value": 0.0447
-          },
-          {
-            "key": "tire_management",
-            "label": "Tire management",
-            "value": 0.061
-          },
-          {
-            "key": "historical_form",
-            "label": "Historical form at this circuit",
-            "value": 0.0221
-          },
-          {
-            "key": "pit_stops",
-            "label": "Pit stops",
-            "value": -0.025
-          }
-        ]
-      }
-    },
-    {
-      "position": 7,
       "driver": "HAM",
       "team": "Ferrari",
       "grid_position": 9,
       "quali_time": null,
-      "win_pct": 4.0,
+      "win_pct": 6.9,
       "win_pct_stdev": 0.3,
-      "podium_pct": 16.4,
-      "points_pct": 79.3,
-      "expected_position": 7.49,
+      "podium_pct": 24.7,
+      "points_pct": 85.8,
+      "expected_position": 6.45,
       "contributions": {
-        "base_score": 0.8586,
+        "base_score": 0.9224,
         "terms": [
           {
             "key": "quali_pace",
@@ -351,7 +299,7 @@
           {
             "key": "season_form",
             "label": "Season form (championship points)",
-            "value": 0.6027
+            "value": 0.6665
           },
           {
             "key": "grid_position",
@@ -382,18 +330,70 @@
       }
     },
     {
+      "position": 7,
+      "driver": "PIA",
+      "team": "McLaren",
+      "grid_position": 4,
+      "quali_time": null,
+      "win_pct": 4.5,
+      "win_pct_stdev": 0.2,
+      "podium_pct": 18.8,
+      "points_pct": 83.1,
+      "expected_position": 7.0,
+      "contributions": {
+        "base_score": 0.8863,
+        "terms": [
+          {
+            "key": "quali_pace",
+            "label": "Quali pace",
+            "value": 0.2159
+          },
+          {
+            "key": "season_form",
+            "label": "Season form (championship points)",
+            "value": 0.5566
+          },
+          {
+            "key": "grid_position",
+            "label": "Grid position",
+            "value": 0.0109
+          },
+          {
+            "key": "top_speed",
+            "label": "Top speed",
+            "value": 0.0447
+          },
+          {
+            "key": "tire_management",
+            "label": "Tire management",
+            "value": 0.061
+          },
+          {
+            "key": "historical_form",
+            "label": "Historical form at this circuit",
+            "value": 0.0221
+          },
+          {
+            "key": "pit_stops",
+            "label": "Pit stops",
+            "value": -0.025
+          }
+        ]
+      }
+    },
+    {
       "position": 8,
       "driver": "HAD",
       "team": "Red Bull",
       "grid_position": 5,
       "quali_time": null,
-      "win_pct": 3.3,
-      "win_pct_stdev": 0.3,
-      "podium_pct": 14.8,
-      "points_pct": 78.6,
-      "expected_position": 7.61,
+      "win_pct": 3.0,
+      "win_pct_stdev": 0.2,
+      "podium_pct": 13.8,
+      "points_pct": 76.8,
+      "expected_position": 7.83,
       "contributions": {
-        "base_score": 0.8496,
+        "base_score": 0.8389,
         "terms": [
           {
             "key": "quali_pace",
@@ -403,7 +403,7 @@
           {
             "key": "season_form",
             "label": "Season form (championship points)",
-            "value": 0.5531
+            "value": 0.5425
           },
           {
             "key": "grid_position",
@@ -442,8 +442,8 @@
       "win_pct": 1.4,
       "win_pct_stdev": 0.2,
       "podium_pct": 6.9,
-      "points_pct": 60.3,
-      "expected_position": 9.62,
+      "points_pct": 59.6,
+      "expected_position": 9.66,
       "contributions": {
         "base_score": 0.7375,
         "terms": [
@@ -493,9 +493,9 @@
       "quali_time": null,
       "win_pct": 0.8,
       "win_pct_stdev": 0.1,
-      "podium_pct": 4.0,
-      "points_pct": 48.0,
-      "expected_position": 10.81,
+      "podium_pct": 4.1,
+      "points_pct": 47.3,
+      "expected_position": 10.85,
       "contributions": {
         "base_score": 0.671,
         "terms": [
@@ -545,9 +545,9 @@
       "quali_time": null,
       "win_pct": 0.7,
       "win_pct_stdev": 0.1,
-      "podium_pct": 3.9,
-      "points_pct": 46.0,
-      "expected_position": 11.03,
+      "podium_pct": 4.0,
+      "points_pct": 45.2,
+      "expected_position": 11.07,
       "contributions": {
         "base_score": 0.6602,
         "terms": [
@@ -598,8 +598,8 @@
       "win_pct": 0.5,
       "win_pct_stdev": 0.1,
       "podium_pct": 2.9,
-      "points_pct": 39.4,
-      "expected_position": 11.69,
+      "points_pct": 38.7,
+      "expected_position": 11.74,
       "contributions": {
         "base_score": 0.623,
         "terms": [
@@ -649,11 +649,11 @@
       "quali_time": null,
       "win_pct": 0.2,
       "win_pct_stdev": 0.1,
-      "podium_pct": 1.2,
-      "points_pct": 22.1,
-      "expected_position": 13.72,
+      "podium_pct": 1.0,
+      "points_pct": 19.1,
+      "expected_position": 14.14,
       "contributions": {
-        "base_score": 0.513,
+        "base_score": 0.4917,
         "terms": [
           {
             "key": "quali_pace",
@@ -663,7 +663,7 @@
           {
             "key": "season_form",
             "label": "Season form (championship points)",
-            "value": 0.2907
+            "value": 0.2695
           },
           {
             "key": "grid_position",
@@ -695,69 +695,17 @@
     },
     {
       "position": 14,
-      "driver": "HUL",
-      "team": "Audi",
-      "grid_position": 16,
-      "quali_time": null,
-      "win_pct": 0.2,
-      "win_pct_stdev": 0.1,
-      "podium_pct": 0.9,
-      "points_pct": 19.8,
-      "expected_position": 13.99,
-      "contributions": {
-        "base_score": 0.4996,
-        "terms": [
-          {
-            "key": "quali_pace",
-            "label": "Quali pace",
-            "value": 0.0795
-          },
-          {
-            "key": "season_form",
-            "label": "Season form (championship points)",
-            "value": 0.3333
-          },
-          {
-            "key": "grid_position",
-            "label": "Grid position",
-            "value": 0.0027
-          },
-          {
-            "key": "top_speed",
-            "label": "Top speed",
-            "value": 0.0447
-          },
-          {
-            "key": "tire_management",
-            "label": "Tire management",
-            "value": 0.061
-          },
-          {
-            "key": "historical_form",
-            "label": "Historical form at this circuit",
-            "value": 0.0033
-          },
-          {
-            "key": "pit_stops",
-            "label": "Pit stops",
-            "value": -0.025
-          }
-        ]
-      }
-    },
-    {
-      "position": 15,
       "driver": "BOR",
       "team": "Audi",
       "grid_position": 13,
       "quali_time": null,
-      "win_pct": 0.1,
-      "win_pct_stdev": 0.0,
-      "podium_pct": 0.5,
-      "points_pct": 10.7,
-      "expected_position": 15.73,
+      "win_pct": 0.2,
+      "win_pct_stdev": 0.1,
+      "podium_pct": 1.0,
+      "points_pct": 18.3,
+      "expected_position": 14.25,
       "contributions": {
-        "base_score": 0.4014,
+        "base_score": 0.4865,
         "terms": [
           {
             "key": "quali_pace",
@@ -767,7 +715,7 @@
           {
             "key": "season_form",
             "label": "Season form (championship points)",
-            "value": 0.195
+            "value": 0.2801
           },
           {
             "key": "grid_position",
@@ -798,23 +746,75 @@
       }
     },
     {
-      "position": 16,
-      "driver": "SAI",
-      "team": "Williams",
-      "grid_position": 17,
+      "position": 15,
+      "driver": "HUL",
+      "team": "Audi",
+      "grid_position": 15,
       "quali_time": null,
-      "win_pct": 0.1,
-      "win_pct_stdev": 0.0,
-      "podium_pct": 0.6,
-      "points_pct": 14.7,
-      "expected_position": 14.8,
+      "win_pct": 0.2,
+      "win_pct_stdev": 0.1,
+      "podium_pct": 1.1,
+      "points_pct": 21.0,
+      "expected_position": 13.81,
       "contributions": {
-        "base_score": 0.4559,
+        "base_score": 0.5111,
         "terms": [
           {
             "key": "quali_pace",
             "label": "Quali pace",
-            "value": 0.0682
+            "value": 0.0909
+          },
+          {
+            "key": "season_form",
+            "label": "Season form (championship points)",
+            "value": 0.3333
+          },
+          {
+            "key": "grid_position",
+            "label": "Grid position",
+            "value": 0.0029
+          },
+          {
+            "key": "top_speed",
+            "label": "Top speed",
+            "value": 0.0447
+          },
+          {
+            "key": "tire_management",
+            "label": "Tire management",
+            "value": 0.061
+          },
+          {
+            "key": "historical_form",
+            "label": "Historical form at this circuit",
+            "value": 0.0033
+          },
+          {
+            "key": "pit_stops",
+            "label": "Pit stops",
+            "value": -0.025
+          }
+        ]
+      }
+    },
+    {
+      "position": 16,
+      "driver": "SAI",
+      "team": "Williams",
+      "grid_position": 16,
+      "quali_time": null,
+      "win_pct": 0.1,
+      "win_pct_stdev": 0.0,
+      "podium_pct": 0.7,
+      "points_pct": 15.7,
+      "expected_position": 14.62,
+      "contributions": {
+        "base_score": 0.4674,
+        "terms": [
+          {
+            "key": "quali_pace",
+            "label": "Quali pace",
+            "value": 0.0795
           },
           {
             "key": "season_form",
@@ -824,7 +824,7 @@
           {
             "key": "grid_position",
             "label": "Grid position",
-            "value": 0.0026
+            "value": 0.0027
           },
           {
             "key": "top_speed",
@@ -858,10 +858,10 @@
       "win_pct": 0.1,
       "win_pct_stdev": 0.0,
       "podium_pct": 0.4,
-      "points_pct": 9.8,
-      "expected_position": 15.76,
+      "points_pct": 8.9,
+      "expected_position": 15.95,
       "contributions": {
-        "base_score": 0.4015,
+        "base_score": 0.3909,
         "terms": [
           {
             "key": "quali_pace",
@@ -871,7 +871,7 @@
           {
             "key": "season_form",
             "label": "Season form (championship points)",
-            "value": 0.2553
+            "value": 0.2446
           },
           {
             "key": "grid_position",
@@ -905,30 +905,30 @@
       "position": 18,
       "driver": "CAM",
       "team": "Haas F1 Team",
-      "grid_position": 15,
+      "grid_position": 18,
       "quali_time": null,
       "win_pct": 0.0,
       "win_pct_stdev": 0.0,
-      "podium_pct": 0.2,
-      "points_pct": 5.0,
-      "expected_position": 17.49,
+      "podium_pct": 0.1,
+      "points_pct": 3.3,
+      "expected_position": 18.17,
       "contributions": {
-        "base_score": 0.2946,
+        "base_score": 0.2494,
         "terms": [
           {
             "key": "quali_pace",
             "label": "Quali pace",
-            "value": 0.0909
+            "value": 0.0568
           },
           {
             "key": "season_form",
             "label": "Season form (championship points)",
-            "value": 0.1099
+            "value": 0.0993
           },
           {
             "key": "grid_position",
             "label": "Grid position",
-            "value": 0.0029
+            "value": 0.0024
           },
           {
             "key": "top_speed",
@@ -957,30 +957,30 @@
       "position": 19,
       "driver": "ALB",
       "team": "Williams",
-      "grid_position": 18,
+      "grid_position": 17,
       "quali_time": null,
       "win_pct": 0.0,
       "win_pct_stdev": 0.0,
       "podium_pct": 0.2,
       "points_pct": 4.7,
-      "expected_position": 17.53,
+      "expected_position": 17.49,
       "contributions": {
-        "base_score": 0.294,
+        "base_score": 0.2949,
         "terms": [
           {
             "key": "quali_pace",
             "label": "Quali pace",
-            "value": 0.0568
+            "value": 0.0682
           },
           {
             "key": "season_form",
             "label": "Season form (championship points)",
-            "value": 0.1454
+            "value": 0.1347
           },
           {
             "key": "grid_position",
             "label": "Grid position",
-            "value": 0.0024
+            "value": 0.0026
           },
           {
             "key": "top_speed",
@@ -1014,10 +1014,10 @@
       "win_pct": 0.0,
       "win_pct_stdev": 0.0,
       "podium_pct": 0.1,
-      "points_pct": 2.8,
-      "expected_position": 18.42,
+      "points_pct": 2.6,
+      "expected_position": 18.54,
       "contributions": {
-        "base_score": 0.2356,
+        "base_score": 0.225,
         "terms": [
           {
             "key": "quali_pace",
@@ -1027,7 +1027,7 @@
           {
             "key": "season_form",
             "label": "Season form (championship points)",
-            "value": 0.1099
+            "value": 0.0993
           },
           {
             "key": "grid_position",
@@ -1066,10 +1066,10 @@
       "win_pct": 0.0,
       "win_pct_stdev": 0.0,
       "podium_pct": 0.1,
-      "points_pct": 2.5,
-      "expected_position": 18.6,
+      "points_pct": 2.3,
+      "expected_position": 18.71,
       "contributions": {
-        "base_score": 0.2242,
+        "base_score": 0.2135,
         "terms": [
           {
             "key": "quali_pace",
@@ -1079,7 +1079,7 @@
           {
             "key": "season_form",
             "label": "Season form (championship points)",
-            "value": 0.1099
+            "value": 0.0993
           },
           {
             "key": "grid_position",
@@ -1118,10 +1118,10 @@
       "win_pct": 0.0,
       "win_pct_stdev": 0.0,
       "podium_pct": 0.1,
-      "points_pct": 2.3,
-      "expected_position": 18.7,
+      "points_pct": 2.1,
+      "expected_position": 18.81,
       "contributions": {
-        "base_score": 0.216,
+        "base_score": 0.2054,
         "terms": [
           {
             "key": "quali_pace",
@@ -1131,7 +1131,7 @@
           {
             "key": "season_form",
             "label": "Season form (championship points)",
-            "value": 0.1099
+            "value": 0.0993
           },
           {
             "key": "grid_position",
@@ -1162,6 +1162,184 @@
       }
     }
   ],
-  "actual": null,
-  "accuracy": null
+  "actual": {
+    "classification": [
+      {
+        "driver": "ANT",
+        "team": "Mercedes",
+        "position": 1,
+        "status": "Finished",
+        "grid_position": 2
+      },
+      {
+        "driver": "RUS",
+        "team": "Mercedes",
+        "position": 2,
+        "status": "Finished",
+        "grid_position": 1
+      },
+      {
+        "driver": "PIA",
+        "team": "McLaren",
+        "position": 3,
+        "status": "Finished",
+        "grid_position": 4
+      },
+      {
+        "driver": "VER",
+        "team": "Red Bull",
+        "position": 4,
+        "status": "Finished",
+        "grid_position": 6
+      },
+      {
+        "driver": "NOR",
+        "team": "McLaren",
+        "position": 5,
+        "status": "Finished",
+        "grid_position": 3
+      },
+      {
+        "driver": "HAM",
+        "team": "Ferrari",
+        "position": 6,
+        "status": "Finished",
+        "grid_position": 9
+      },
+      {
+        "driver": "LEC",
+        "team": "Ferrari",
+        "position": 7,
+        "status": "Finished",
+        "grid_position": 7
+      },
+      {
+        "driver": "HAD",
+        "team": "Red Bull",
+        "position": 8,
+        "status": "Finished",
+        "grid_position": 5
+      },
+      {
+        "driver": "LAW",
+        "team": "RB F1 Team",
+        "position": 9,
+        "status": "Lapped",
+        "grid_position": 10
+      },
+      {
+        "driver": "BOR",
+        "team": "Audi",
+        "position": 10,
+        "status": "Lapped",
+        "grid_position": 13
+      },
+      {
+        "driver": "BEA",
+        "team": "Haas F1 Team",
+        "position": 11,
+        "status": "Lapped",
+        "grid_position": 11
+      },
+      {
+        "driver": "HUL",
+        "team": "Audi",
+        "position": 12,
+        "status": "Lapped",
+        "grid_position": 15
+      },
+      {
+        "driver": "COL",
+        "team": "Alpine F1 Team",
+        "position": 13,
+        "status": "Lapped",
+        "grid_position": 14
+      },
+      {
+        "driver": "GAS",
+        "team": "Alpine F1 Team",
+        "position": 14,
+        "status": "Lapped",
+        "grid_position": 12
+      },
+      {
+        "driver": "SAI",
+        "team": "Williams",
+        "position": 15,
+        "status": "Lapped",
+        "grid_position": 16
+      },
+      {
+        "driver": "CAM",
+        "team": "Haas F1 Team",
+        "position": 16,
+        "status": "Lapped",
+        "grid_position": 18
+      },
+      {
+        "driver": "ALB",
+        "team": "Williams",
+        "position": 17,
+        "status": "Lapped",
+        "grid_position": 17
+      },
+      {
+        "driver": "PER",
+        "team": "Cadillac F1 Team",
+        "position": 18,
+        "status": "Lapped",
+        "grid_position": 22
+      },
+      {
+        "driver": "BOT",
+        "team": "Cadillac F1 Team",
+        "position": 19,
+        "status": "Lapped",
+        "grid_position": 21
+      },
+      {
+        "driver": "ALO",
+        "team": "Aston Martin",
+        "position": 20,
+        "status": "Retired",
+        "grid_position": 19
+      },
+      {
+        "driver": "STR",
+        "team": "Aston Martin",
+        "position": 21,
+        "status": "Retired",
+        "grid_position": 20
+      },
+      {
+        "driver": "LIN",
+        "team": "RB F1 Team",
+        "position": 22,
+        "status": "Retired",
+        "grid_position": 8
+      }
+    ],
+    "graded_at": "2026-11-29T19:57:40.097400+00:00"
+  },
+  "accuracy": {
+    "predicted_winner": "ANT",
+    "predicted_winner_prob_pct": 27.1,
+    "actual_winner": "ANT",
+    "winner_correct": true,
+    "actual_winner_predicted_prob_pct": 27.1,
+    "podium_hits": 1,
+    "brier_score_win": 0.0282,
+    "mean_abs_position_error": 2.15,
+    "result_notes": [
+      "VER (predicted podium) finished P4 instead.",
+      "NOR (predicted podium) finished P5 instead.",
+      "RUS finished P2 \u2014 the model projected around P5.",
+      "PIA finished P3 \u2014 the model projected around P7."
+    ],
+    "baseline": {
+      "polesitter": "RUS",
+      "winner_correct": false,
+      "brier_score_win": 0.0909
+    }
+  }
 }
