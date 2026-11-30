@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated_at": "2026-11-29T19:57:40.121594+00:00",
+  "updated_at": "2026-11-30T02:28:06.290651+00:00",
   "races": [
     {
       "round": 1,
@@ -161,7 +161,7 @@
       "slug": "2026-r23-abu-dhabi-grand-prix",
       "race_name": "Abu Dhabi Grand Prix",
       "race_date": "2026-12-06",
-      "status": "not_predicted"
+      "status": "predicted"
     }
   ],
   "next_race_slug": "2026-r23-abu-dhabi-grand-prix",
