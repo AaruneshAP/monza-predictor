@@ -4,7 +4,7 @@
   "race_name": "Abu Dhabi Grand Prix",
   "slug": "2026-r23-abu-dhabi-grand-prix",
   "race_date": "2026-12-06",
-  "generated_at": "2026-11-30T02:28:05.832428+00:00",
+  "generated_at": "2026-11-30T12:57:02.809322+00:00",
   "window_laps": 3,
   "safety_car_probability_pct": 60.0,
   "drivers": [
@@ -17,6 +17,10 @@
       "team": "Red Bull"
     },
     {
+      "driver": "RUS",
+      "team": "Mercedes"
+    },
+    {
       "driver": "HAM",
       "team": "Ferrari"
     },
@@ -25,15 +29,11 @@
       "team": "Ferrari"
     },
     {
-      "driver": "RUS",
-      "team": "Mercedes"
-    },
-    {
-      "driver": "NOR",
+      "driver": "PIA",
       "team": "McLaren"
     },
     {
-      "driver": "PIA",
+      "driver": "NOR",
       "team": "McLaren"
     },
     {
@@ -53,6 +53,15 @@
     },
     {
       "undercut_driver": "ANT",
+      "rival_driver": "RUS",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "ANT",
       "rival_driver": "HAM",
       "window_laps": 3,
       "success_pct": 71.2,
@@ -71,7 +80,7 @@
     },
     {
       "undercut_driver": "ANT",
-      "rival_driver": "RUS",
+      "rival_driver": "PIA",
       "window_laps": 3,
       "success_pct": 71.2,
       "safety_car_window_pct": 3.3,
@@ -81,15 +90,6 @@
     {
       "undercut_driver": "ANT",
       "rival_driver": "NOR",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "ANT",
-      "rival_driver": "PIA",
       "window_laps": 3,
       "success_pct": 71.2,
       "safety_car_window_pct": 3.3,
@@ -116,6 +116,15 @@
     },
     {
       "undercut_driver": "VER",
+      "rival_driver": "RUS",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "VER",
       "rival_driver": "HAM",
       "window_laps": 3,
       "success_pct": 71.2,
@@ -134,7 +143,7 @@
     },
     {
       "undercut_driver": "VER",
-      "rival_driver": "RUS",
+      "rival_driver": "PIA",
       "window_laps": 3,
       "success_pct": 71.2,
       "safety_car_window_pct": 3.3,
@@ -144,15 +153,6 @@
     {
       "undercut_driver": "VER",
       "rival_driver": "NOR",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "VER",
-      "rival_driver": "PIA",
       "window_laps": 3,
       "success_pct": 71.2,
       "safety_car_window_pct": 3.3,
@@ -169,132 +169,6 @@
       "tire_deg_slope_s_per_lap": 0.05
     },
     {
-      "undercut_driver": "HAM",
-      "rival_driver": "ANT",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "HAM",
-      "rival_driver": "VER",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "HAM",
-      "rival_driver": "LEC",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "HAM",
-      "rival_driver": "RUS",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "HAM",
-      "rival_driver": "NOR",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "HAM",
-      "rival_driver": "PIA",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "HAM",
-      "rival_driver": "HAD",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "LEC",
-      "rival_driver": "ANT",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "LEC",
-      "rival_driver": "VER",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "LEC",
-      "rival_driver": "HAM",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "LEC",
-      "rival_driver": "RUS",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "LEC",
-      "rival_driver": "NOR",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "LEC",
-      "rival_driver": "PIA",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "LEC",
-      "rival_driver": "HAD",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
       "undercut_driver": "RUS",
       "rival_driver": "ANT",
       "window_laps": 3,
@@ -332,15 +206,6 @@
     },
     {
       "undercut_driver": "RUS",
-      "rival_driver": "NOR",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "RUS",
       "rival_driver": "PIA",
       "window_laps": 3,
       "success_pct": 71.2,
@@ -350,6 +215,15 @@
     },
     {
       "undercut_driver": "RUS",
+      "rival_driver": "NOR",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "RUS",
       "rival_driver": "HAD",
       "window_laps": 3,
       "success_pct": 71.2,
@@ -358,7 +232,7 @@
       "tire_deg_slope_s_per_lap": 0.05
     },
     {
-      "undercut_driver": "NOR",
+      "undercut_driver": "HAM",
       "rival_driver": "ANT",
       "window_laps": 3,
       "success_pct": 71.2,
@@ -367,7 +241,7 @@
       "tire_deg_slope_s_per_lap": 0.05
     },
     {
-      "undercut_driver": "NOR",
+      "undercut_driver": "HAM",
       "rival_driver": "VER",
       "window_laps": 3,
       "success_pct": 71.2,
@@ -376,25 +250,7 @@
       "tire_deg_slope_s_per_lap": 0.05
     },
     {
-      "undercut_driver": "NOR",
-      "rival_driver": "HAM",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "NOR",
-      "rival_driver": "LEC",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "NOR",
+      "undercut_driver": "HAM",
       "rival_driver": "RUS",
       "window_laps": 3,
       "success_pct": 71.2,
@@ -403,7 +259,16 @@
       "tire_deg_slope_s_per_lap": 0.05
     },
     {
-      "undercut_driver": "NOR",
+      "undercut_driver": "HAM",
+      "rival_driver": "LEC",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "HAM",
       "rival_driver": "PIA",
       "window_laps": 3,
       "success_pct": 71.2,
@@ -412,7 +277,79 @@
       "tire_deg_slope_s_per_lap": 0.05
     },
     {
-      "undercut_driver": "NOR",
+      "undercut_driver": "HAM",
+      "rival_driver": "NOR",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "HAM",
+      "rival_driver": "HAD",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "LEC",
+      "rival_driver": "ANT",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "LEC",
+      "rival_driver": "VER",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "LEC",
+      "rival_driver": "RUS",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "LEC",
+      "rival_driver": "HAM",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "LEC",
+      "rival_driver": "PIA",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "LEC",
+      "rival_driver": "NOR",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "LEC",
       "rival_driver": "HAD",
       "window_laps": 3,
       "success_pct": 71.2,
@@ -440,6 +377,15 @@
     },
     {
       "undercut_driver": "PIA",
+      "rival_driver": "RUS",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "PIA",
       "rival_driver": "HAM",
       "window_laps": 3,
       "success_pct": 71.2,
@@ -450,15 +396,6 @@
     {
       "undercut_driver": "PIA",
       "rival_driver": "LEC",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "PIA",
-      "rival_driver": "RUS",
       "window_laps": 3,
       "success_pct": 71.2,
       "safety_car_window_pct": 3.3,
@@ -484,6 +421,69 @@
       "tire_deg_slope_s_per_lap": 0.05
     },
     {
+      "undercut_driver": "NOR",
+      "rival_driver": "ANT",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "NOR",
+      "rival_driver": "VER",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "NOR",
+      "rival_driver": "RUS",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "NOR",
+      "rival_driver": "HAM",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "NOR",
+      "rival_driver": "LEC",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "NOR",
+      "rival_driver": "PIA",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "NOR",
+      "rival_driver": "HAD",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
       "undercut_driver": "HAD",
       "rival_driver": "ANT",
       "window_laps": 3,
@@ -495,6 +495,15 @@
     {
       "undercut_driver": "HAD",
       "rival_driver": "VER",
+      "window_laps": 3,
+      "success_pct": 71.2,
+      "safety_car_window_pct": 3.3,
+      "pit_loss_s": 20.0,
+      "tire_deg_slope_s_per_lap": 0.05
+    },
+    {
+      "undercut_driver": "HAD",
+      "rival_driver": "RUS",
       "window_laps": 3,
       "success_pct": 71.2,
       "safety_car_window_pct": 3.3,
@@ -521,7 +530,7 @@
     },
     {
       "undercut_driver": "HAD",
-      "rival_driver": "RUS",
+      "rival_driver": "PIA",
       "window_laps": 3,
       "success_pct": 71.2,
       "safety_car_window_pct": 3.3,
@@ -531,15 +540,6 @@
     {
       "undercut_driver": "HAD",
       "rival_driver": "NOR",
-      "window_laps": 3,
-      "success_pct": 71.2,
-      "safety_car_window_pct": 3.3,
-      "pit_loss_s": 20.0,
-      "tire_deg_slope_s_per_lap": 0.05
-    },
-    {
-      "undercut_driver": "HAD",
-      "rival_driver": "PIA",
       "window_laps": 3,
       "success_pct": 71.2,
       "safety_car_window_pct": 3.3,
